@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Canva icon">
+<path id="Vector" d="M52.5 30.375C52.5 42.8014 42.4264 52.875 30 52.875C17.5736 52.875 7.5 42.8014 7.5 30.375C7.5 17.9486 17.5736 7.875 30 7.875C42.4264 7.875 52.5 17.9486 52.5 30.375Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_48)"/>
+<path id="Vector_2" d="M39 23.25C37.6115 21.9529 35.8742 21.0899 34.0017 20.7669C32.1293 20.4439 30.2033 20.6751 28.4604 21.432C26.7176 22.1889 25.2339 23.4386 24.1918 25.0274C23.1496 26.6162 22.5944 28.4749 22.5944 30.375C22.5944 32.2751 23.1496 34.1338 24.1918 35.7226C25.2339 37.3114 26.7176 38.5611 28.4604 39.318C30.2033 40.0749 32.1293 40.3061 34.0017 39.9831C35.8742 39.6601 37.6115 38.7971 39 37.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_48)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_48" x1="30" y1="7.875" x2="30" y2="52.875" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_48" x1="30.7972" y1="20.625" x2="30.7972" y2="40.125" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+</defs>
+</svg>

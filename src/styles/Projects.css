@@ -6,7 +6,7 @@
 .projects__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 580px)); justify-content: space-between; gap: 24px 40px; }
 
 .pcard { background: #191022; border: 1px solid #241735; border-radius: 12px; box-shadow: 0 15px 40px #6f36d73d, 0 3px 8px #00000075; transition: transform .35s ease, box-shadow .35s ease; }
-.pcard.is-visible:hover { transform: translateY(-8px); box-shadow: 0 24px 54px #6f36d766, 0 3px 8px #00000075; }
+.pcard.is-visible:hover { box-shadow: 0 24px 54px #6f36d766, 0 3px 8px #00000075; }
 .pcard__link { display: flex; flex-direction: column; gap: 19px; padding: 30px 32px 10px; min-height: 445px; }
 
 .art { position: relative; width: 100%; max-width: 514px; margin: 0 auto; overflow: hidden; border-radius: 12px; }

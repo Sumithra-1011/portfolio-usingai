@@ -1,18 +1,26 @@
 .exp { background: var(--bg-exp); padding: 53px 20px 53px; }
-.exp__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 1187px; margin: 0 auto; }
+/* Figma: Education (556) | 38 | divider | 38 | Experience (581) = 1213 */
+.exp__grid { display: grid; grid-template-columns: 556fr 0 581fr; column-gap: 38px; align-items: start; max-width: 1213px; margin: 0 auto; }
 .exp__col { display: flex; flex-direction: column; gap: 27px; min-width: 0; }
 .exp__head { display: flex; align-items: center; justify-content: center; gap: 15px; height: 74px; }
 .exp__head .section-title { font-size: 43px; line-height: 55px; white-space: nowrap; }
-.exp__card { display: flex; flex-direction: column; justify-content: center; gap: 6px; min-height: 128px; padding: 14px 20px 14px 26px; background: #17101f; border: 1px solid #21162b; border-radius: 13px; filter: drop-shadow(0 12px 13px #00000061) drop-shadow(0 3px 4px #00000075); transition: transform .3s, border-color .3s; }
-.exp__card:hover { transform: translateX(6px); border-color: #4a2f78; }
+.exp__card { display: flex; flex-direction: column; justify-content: center; gap: 6px; width: 560px; max-width: 100%; min-height: 128px; padding: 14px 20px 14px 26px; background: #17101f; border: 1px solid #452981; border-radius: 13px; filter: drop-shadow(0 12px 13px #00000061) drop-shadow(0 3px 4px #00000075); transition: transform .3s, border-color .3s; }
+.exp__card:hover { border-color: #6a45b8; }
 .exp__role { font: 700 18px/23px var(--font-sora); color: #ae83ff; }
-.exp__place { font: 700 24px/30px var(--font-sora); color: var(--nav-text); }
+.exp__place { font: 700 20px/30px var(--font-sora); color: #f4f1f8; }
 .exp__period { font: 400 14px/18px var(--font-sora); color: #cdc3d6; }
 
-@media (max-width: 960px) { .exp__grid { grid-template-columns: 1fr; gap: 48px; } }
+/* vertical divider: 551px tall line image, rotated like in Figma */
+.exp__divider { position: relative; align-self: center; width: 0; height: 551px; }
+.exp__divider img { position: absolute; left: -275.5px; top: calc(50% - 5px); width: 551px; height: 5px; max-width: none; object-fit: fill; transform-origin: 275.5px 5px; transform: rotate(-90deg); }
+
+@media (max-width: 960px) {
+  .exp__grid { grid-template-columns: 1fr; row-gap: 48px; }
+  .exp__divider { display: none; }
+}
 @media (max-width: 600px) {
   .exp__head .section-title { font-size: 28px; line-height: 1.2; }
   .exp__head img { width: 34px; height: 34px; }
-  .exp__place { font-size: 19px; line-height: 26px; }
-  .exp__role { font-size: 16px; }
+  .exp__place { font-size: 17px; line-height: 26px; }
+  .exp__role { font-size: 15px; }
 }
