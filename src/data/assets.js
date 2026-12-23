@@ -1,4 +1,5 @@
 // Every image/icon used by the design, exported from Figma (file pr49ykAsBKAB8sF3lIt1vV, node 302:1006 (corrected design)).
+// Every image/icon used by the design, exported from Figma (file pr49ykAsBKAB8sF3lIt1vV, node 302:1006 (corrected design)).
 // key -> [local file name, Figma asset hash]. Run `npm run assets` to download them into /public/assets.
 export const ASSET_BASE = 'https://www.figma.com/api/mcp/asset/03a9de62-d617-4c04-9742-1674841f1cdd';
 
@@ -17,6 +18,7 @@ export const FILES = {
   dashboard: ['dashboard.png', 'd28ea91c589c710f.png'],
   // vectors (svg)
   heroGradient: ['hero-gradient.svg', 'ea5f8e2eb98f7141.svg'],
+  portraitGlow: ['portrait-glow-v2.svg', '6b2a366d67390cd6.svg'],
   portraitGlow: ['portrait-glow-v2.svg', '6b2a366d67390cd6.svg'],
   galleryGlow: ['gallery-glow.svg', '4eb3a549737921fe.svg'],
   sparklesYellow: ['sparkles-yellow.svg', '626ceda23f87a9c7.svg'],
@@ -37,7 +39,19 @@ export const FILES = {
   line403: ['line-403.svg', 'c29389e331f6fb57.svg'],
   vector35: ['vector-35.svg', '8303fb79599ee686.svg'],
   skillFigma: ['skill-figma-v2.svg', '5688e58c126c3138.svg'],
+  line403: ['line-403.svg', 'c29389e331f6fb57.svg'],
+  vector35: ['vector-35.svg', '8303fb79599ee686.svg'],
+  skillFigma: ['skill-figma-v2.svg', '5688e58c126c3138.svg'],
   skillGlow: ['skill-glow.svg', '98e00d9592c7304b.svg'],
+  skillCanva: ['skill-canva-v2.svg', '79bbdb8855f5f89c.svg'],
+  skillMiro: ['skill-miro-v2.svg', '9590e2ef034f0c71.svg'],
+  skillBalsamiq: ['skill-balsamiq-v2.svg', 'd5b7a6d5dd233f70.svg'],
+  skillXd: ['skill-adobe-xd-v2.svg', 'cf2750d564d4572b.svg'],
+  skillResearch: ['skill-user-research-v2.svg', 'a0929c844e70a62c.svg'],
+  skillWireframe: ['skill-wireframe-v2.svg', '86b69f2e9fcdd95c.svg'],
+  skillResponsive: ['skill-responsive-v2.svg', 'bb40434c4e74d101.svg'],
+  skillPrototype: ['skill-prototyping-v2.svg', '83710ecc736044d7.svg'],
+  skillIA: ['skill-information-architecture-v2.svg', '10af57232940bf1b.svg'],
   skillCanva: ['skill-canva-v2.svg', '79bbdb8855f5f89c.svg'],
   skillMiro: ['skill-miro-v2.svg', '9590e2ef034f0c71.svg'],
   skillBalsamiq: ['skill-balsamiq-v2.svg', 'd5b7a6d5dd233f70.svg'],
