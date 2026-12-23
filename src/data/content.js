@@ -23,7 +23,7 @@ export const MARQUEE = [
 // edit the intro, deliverables and tools so they describe what you really offer.
 export const SERVICES = [
   {
-    title: 'UI/UX Design', text: 'Designing intuitive and engaging user experiences that drive results.', icon: 'sparkle', featured: true,
+    title: 'UI/UX Design', text: 'Designing intuitive and engaging\nuser experiences that drive\nresults.', icon: 'sparkle', featured: true,
     details: {
       intro: 'I design clear, user-friendly interfaces backed by research, so every screen is easy to use and meets real user needs.',
       deliverables: ['User research and user flows', 'Wireframes for every key screen', 'Information architecture', 'Interactive, clickable prototypes'],
@@ -31,7 +31,7 @@ export const SERVICES = [
     },
   },
   {
-    title: 'Website Design', text: 'Building fast, responsive and modern websites with clean design.', icon: 'web',
+    title: 'Website Design', text: 'Building fast, responsive and\nmodern websites with clean design.', icon: 'web',
     details: {
       intro: 'Modern, clean website designs that look great and work smoothly on desktop, tablet and mobile.',
       deliverables: ['Wireframes and page layouts', 'Responsive designs for all screen sizes', 'Clickable prototypes to review before development', 'Clean handoff of designs for developers'],
@@ -39,7 +39,7 @@ export const SERVICES = [
     },
   },
   {
-    title: 'Mobile Design', text: 'Crafting beautiful and usable mobile app designs.', icon: 'mobile',
+    title: 'Mobile Design', text: 'Crafting beautiful and usable\nmobile app designs.', icon: 'mobile',
     details: {
       intro: 'Mobile app designs that feel natural to use, with simple navigation and polished screens.',
       deliverables: ['App user flows and wireframes', 'High-fidelity mobile screens', 'Interactive app prototypes', 'Consistent look across every screen'],
@@ -47,7 +47,7 @@ export const SERVICES = [
     },
   },
   {
-    title: 'Brand Identity', text: 'Creating unique brand identities that stand out from the crowd.', icon: 'brand',
+    title: 'Brand Identity', text: 'Creating unique brand identities\nthat stand out from the crowd.', icon: 'brand',
     details: {
       intro: 'A distinct, consistent visual identity that helps your brand get noticed and remembered.',
       deliverables: ['Logo and visual direction', 'Colour palette and typography', 'Social media and marketing visuals', 'Simple brand guidelines'],
@@ -70,9 +70,9 @@ export const EXPERIENCE = [
 ];
 
 export const EDUCATION = [
-  { role: 'UIUX Designer', place: 'De Mentee Academy', period: 'Oct 2023 - Mar 2024' },
-  { role: 'Periyar University', place: 'Msc Computer Science', period: '2021-2023' },
   { role: 'Sri Sakthi Kailash Women’s college', place: 'Bsc Computer Science', period: '2018-2021' },
+  { role: 'Periyar University', place: 'Msc Computer Science', period: '2021-2023' },
+  { role: 'UIUX Designer', place: 'De Mentee Academy', period: 'Oct 2023 - Mar 2024' },
 ];
 
 export const SKILLS = [

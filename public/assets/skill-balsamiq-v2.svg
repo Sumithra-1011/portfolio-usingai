@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="156" height="136" viewBox="0 0 156 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000005706">
+<ellipse id="Research profile glow" cx="78" cy="68" rx="78" ry="68" fill="url(#paint0_radial_0_56)"/>
+<g id="Balsamiq icon">
+<path id="Vector" d="M67.125 46.625H88.125C94.3382 46.625 99.375 51.6618 99.375 57.875V78.875C99.375 85.0882 94.3382 90.125 88.125 90.125H67.125C60.9118 90.125 55.875 85.0882 55.875 78.875V57.875C55.875 51.6618 60.9118 46.625 67.125 46.625Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_56)"/>
+<path id="Vector_2" d="M71.25 68H80.25C81.8413 68 83.3674 67.3679 84.4926 66.2426C85.6179 65.1174 86.25 63.5913 86.25 62C86.25 60.4087 85.6179 58.8826 84.4926 57.7574C83.3674 56.6321 81.8413 56 80.25 56H71.25V80.75H81C82.6908 80.75 84.3123 80.0783 85.5078 78.8828C86.7033 77.6873 87.375 76.0658 87.375 74.375C87.375 72.6842 86.7033 71.0627 85.5078 69.8672C84.3123 68.6717 82.6908 68 81 68H71.25Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_56)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_56" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(78 68) scale(78 68)">
+<stop stop-color="#A58BFF" stop-opacity="0.15"/>
+<stop offset="1" stop-color="#A58BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_56" x1="77.625" y1="46.625" x2="77.625" y2="90.125" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_56" x1="79.3125" y1="56" x2="79.3125" y2="80.75" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+</defs>
+</svg>
