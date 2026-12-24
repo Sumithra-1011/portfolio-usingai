@@ -25,8 +25,9 @@ export default function Experience() {
   return (
     <section id="experience" className="exp">
       <div className="exp__grid">
-        <Column title="My Experience" icon={A.briefcase} items={EXPERIENCE} />
-        <Column title="My Education" icon={A.gradCap} items={EDUCATION} delay={0.12} />
+        <Column title="My Education" icon={A.gradCap} items={EDUCATION} />
+        <div className="exp__divider" aria-hidden="true"><img src={A.line403} alt="" /></div>
+        <Column title="My Experience" icon={A.briefcase} items={EXPERIENCE} delay={0.12} />
       </div>
     </section>
   );

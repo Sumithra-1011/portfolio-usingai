@@ -1,0 +1,18 @@
+/* Card animation: tilt + cursor spotlight. Classes/variables are set by hooks/useCardEffects.js */
+.fx-card { position: relative; will-change: transform; }
+.fx-card.reveal.is-visible, .fx-card:not(.reveal) {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0px));
+  transition: transform .6s cubic-bezier(.2, .8, .2, 1), box-shadow .35s ease, border-color .35s ease;
+  transition-delay: 0s;
+}
+.fx-card.reveal.is-visible.is-tilting, .fx-card.is-tilting:not(.reveal) {
+  transition: transform .12s ease-out, box-shadow .35s ease, border-color .35s ease;
+}
+.fx-card:hover { --ty: -8px; }
+.skill__tile.fx-card:hover { --ty: -6px; }
+.exp__card.fx-card:hover { --ty: 0px; }
+
+/* light that follows the cursor */
+.fx-card::after { content: ''; position: absolute; inset: 0; z-index: 2; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(162, 113, 255, .22), transparent 60%); }
+.fx-card:hover::after { opacity: 1; }

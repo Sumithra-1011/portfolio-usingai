@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="156" height="136" viewBox="0 0 156 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000005706">
+<ellipse id="Research profile glow" cx="78" cy="68" rx="78" ry="68" fill="url(#paint0_radial_0_43)"/>
+<g id="Miro icon">
+<path id="Vector" d="M67.5 46.625H88.5C94.7132 46.625 99.75 51.6618 99.75 57.875V78.875C99.75 85.0882 94.7132 90.125 88.5 90.125H67.5C61.2868 90.125 56.25 85.0882 56.25 78.875V57.875C56.25 51.6618 61.2868 46.625 67.5 46.625Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_43)"/>
+<path id="Vector_2" d="M66 77.75L72.75 58.25L78 73.25L83.25 52.25L89.25 77.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_43)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_43" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(78 68) scale(78 68)">
+<stop stop-color="#A58BFF" stop-opacity="0.15"/>
+<stop offset="1" stop-color="#A58BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_43" x1="78" y1="46.625" x2="78" y2="90.125" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_43" x1="77.625" y1="52.25" x2="77.625" y2="77.75" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+</defs>
+</svg>

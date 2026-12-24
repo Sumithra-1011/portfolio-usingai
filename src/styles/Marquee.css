@@ -1,9 +1,10 @@
 .marquee { position: relative; z-index: 3; margin: 0 -41px; height: 94px; overflow: hidden; border: 1px solid #45447a; border-radius: 999px; background: #19183180; display: flex; align-items: center; backdrop-filter: blur(4px); }
-.marquee__track { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+.marquee__track { display: flex; width: max-content; animation: marquee var(--dur, 30s) linear infinite; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
-.marquee__group { display: flex; gap: 40px; padding: 0 40px 0 0; margin: 0; list-style: none; }
-.marquee__group li { display: flex; align-items: center; gap: 4px; white-space: nowrap; font: 600 24px/1 var(--font-poppins); text-transform: capitalize; color: #fff; }
-@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee__group { display: flex; gap: 20px; padding: 0 20px 0 0; margin: 0; list-style: none; }
+.marquee__group li { display: flex; align-items: center; gap: 4px; white-space: nowrap; font: 600 20px/1 var(--font-poppins); text-transform: capitalize; color: #fff; }
+/* one copy = 100% of the track / number of copies, so the loop is seamless however many copies are rendered */
+@keyframes marquee { to { transform: translateX(calc(-100% / var(--copies, 2))); } }
 @media (max-width: 700px) {
   .marquee { height: 64px; margin: 0 -20px; }
   .marquee__group li { font-size: 18px; }

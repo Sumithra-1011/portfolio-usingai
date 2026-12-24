@@ -17,7 +17,7 @@ export default function Projects() {
         </Reveal>
         <div className="projects__grid">
           {PROJECTS.map((p, i) => (
-            <Reveal as="article" key={p.title} delay={(i % 2) * 0.12} className="pcard">
+            <Reveal as="article" key={p.title} delay={(i % 2) * 0.15} animation="fadeInUpBig" replay className="pcard">
               <a href={p.href} className="pcard__link" aria-label={`Open ${p.title}`}>
                 <ProjectArt variant={p.art} />
                 <div className="pcard__meta">

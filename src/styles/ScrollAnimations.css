@@ -1,0 +1,7 @@
+/* Animate.css entrances for the cards (triggered from hooks/useReveal.js): Services use "backInUp", Projects use "fadeInUpBig".
+   Animate.css fills the element with its keyframes while it plays; the stagger comes from each card's --d delay. */
+.reveal.animated { --animate-duration: 1.1s; animation-delay: var(--d, 0s); }
+
+/* backInUp starts 1200px (fadeInUpBig 2000px) below the card's place. Clip the sections so that never stretches the page (.projects already clips). */
+.services { overflow: hidden; }
+@supports (overflow: clip) { .services { overflow: visible; overflow-y: clip; } }

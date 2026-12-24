@@ -1,0 +1,2 @@
+.progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 70; pointer-events: none; }
+.progress span { display: block; height: 100%; transform: scaleX(0); transform-origin: left; background: linear-gradient(to right, #7f4ae8, #a271ff, #faf7ff); box-shadow: 0 0 12px rgba(162, 113, 255, .8); }

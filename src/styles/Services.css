@@ -1,9 +1,9 @@
 .services { max-width: 1240px; margin: 0 auto; padding: 26px 20px 63px; }
 .services__head { max-width: 622px; margin: 0 auto 24px; padding: 10px; display: flex; flex-direction: column; gap: 10px; align-items: center; }
 .services__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 285px)); justify-content: space-between; gap: 22px; max-width: 1206px; margin: 0 auto; }
-.svc { display: flex; flex-direction: column; align-items: center; gap: 19px; min-height: 286px; padding: 31px 20px 24px; border: 1.36px solid var(--border); border-radius: 17.7px; background: var(--surface); text-align: center; transition: transform .35s ease, box-shadow .35s ease, border-color .35s; }
-.svc--featured { background: linear-gradient(to bottom, #4b2c89, #05000f); }
-.svc.is-visible:hover { transform: translateY(-8px); border-color: #4b3fa0; box-shadow: 0 20px 40px rgba(111, 54, 215, .28); }
+.svc { display: flex; flex-direction: column; align-items: center; gap: 19px; min-height: 286px; padding: 31px 20px 24px; border: 1.36px solid #452981; border-radius: 17.7px; background: var(--surface); text-align: center; transition: transform .35s ease, box-shadow .35s ease, border-color .35s; }
+.svc--featured { background: linear-gradient(to bottom, #4b2c89, #05000f); border-color: var(--border); }
+.svc.is-visible:hover { border-color: #4b3fa0; box-shadow: 0 20px 40px rgba(111, 54, 215, .28); }
 .svc__icon { display: grid; place-items: center; flex: none; width: 59.2px; height: 59.2px; border-radius: 29.9px; background: linear-gradient(129.29deg, #804be9, #0e0b31); }
 .svc__glyph { width: 24px; height: 24px; }
 .svc__glyph--sm { width: 20.4px; height: 20.4px; }
@@ -11,7 +11,7 @@
 .brand > span { position: absolute; inset: 8.32% 8.33% 8.35% 8.33%; }
 .brand img { position: absolute; inset: -4.5%; width: 109%; height: 109%; max-width: none; }
 .svc h3 { font: 700 17.966px/23.138px var(--font-inter); color: var(--text); }
-.svc p { max-width: 245px; margin-top: -11px; font: 400 14.427px/23.138px var(--font-inter); color: var(--muted); text-wrap: balance; }
+.svc p { margin-top: -11px; font: 400 14.427px/23.138px var(--font-inter); color: var(--muted); }
 .svc__more { margin-top: auto; padding: 0; background: none; border: 0; cursor: pointer; font: 500 14.836px/19px var(--font-inter); color: var(--text); white-space: nowrap; }
 .svc__arrow { display: inline-block; transition: transform .3s; }
 .svc__arrow--tilt { transform: rotate(-31.82deg); }

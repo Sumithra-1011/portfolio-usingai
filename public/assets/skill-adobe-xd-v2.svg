@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="156" height="136" viewBox="0 0 156 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000005706">
+<ellipse id="Research profile glow" cx="78" cy="68" rx="78" ry="68" fill="url(#paint0_radial_0_37)"/>
+<g id="Adobe XD icon">
+<path id="Vector" d="M67.125 46.625H88.125C94.3382 46.625 99.375 51.6618 99.375 57.875V78.875C99.375 85.0882 94.3382 90.125 88.125 90.125H67.125C60.9118 90.125 55.875 85.0882 55.875 78.875V57.875C55.875 51.6618 60.9118 46.625 67.125 46.625Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_37)"/>
+<path id="Vector_2" d="M62.25 60.5L74.25 76.25M74.25 60.5L62.25 76.25M90.75 59V77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_37)"/>
+<path id="Vector_3" d="M90.75 71.75C90.75 74.4424 88.5674 76.625 85.875 76.625C83.1826 76.625 81 74.4424 81 71.75C81 69.0576 83.1826 66.875 85.875 66.875C88.5674 66.875 90.75 69.0576 90.75 71.75Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint3_linear_0_37)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_37" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(78 68) scale(78 68)">
+<stop stop-color="#A58BFF" stop-opacity="0.15"/>
+<stop offset="1" stop-color="#A58BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_37" x1="77.625" y1="46.625" x2="77.625" y2="90.125" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_37" x1="76.5" y1="59" x2="76.5" y2="77" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_37" x1="85.875" y1="66.875" x2="85.875" y2="76.625" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+</defs>
+</svg>

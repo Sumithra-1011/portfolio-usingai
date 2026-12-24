@@ -1,0 +1,38 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="156" height="136" viewBox="0 0 156 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000005706">
+<ellipse id="Research profile glow" cx="78" cy="68" rx="78" ry="68" fill="url(#paint0_radial_0_4)"/>
+<g id="Information Architecture icon">
+<path id="Vector" d="M72.125 44.75H84.125C85.7819 44.75 87.125 46.0931 87.125 47.75V53.75C87.125 55.4069 85.7819 56.75 84.125 56.75H72.125C70.4681 56.75 69.125 55.4069 69.125 53.75V47.75C69.125 46.0931 70.4681 44.75 72.125 44.75Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_4)"/>
+<path id="Vector_2" d="M78.5 56.75V78.875M60.5 78.5V67.25H96.5V78.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_4)"/>
+<path id="Vector_3" d="M56 78.875H64.25C65.9069 78.875 67.25 80.2181 67.25 81.875V87.875C67.25 89.5319 65.9069 90.875 64.25 90.875H56C54.3431 90.875 53 89.5319 53 87.875V81.875C53 80.2181 54.3431 78.875 56 78.875Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint3_linear_0_4)"/>
+<path id="Vector_4" d="M74.375 78.875H82.625C84.2819 78.875 85.625 80.2181 85.625 81.875V87.875C85.625 89.5319 84.2819 90.875 82.625 90.875H74.375C72.7181 90.875 71.375 89.5319 71.375 87.875V81.875C71.375 80.2181 72.7181 78.875 74.375 78.875Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint4_linear_0_4)"/>
+<path id="Vector_5" d="M92 78.875H100.25C101.907 78.875 103.25 80.2181 103.25 81.875V87.875C103.25 89.5319 101.907 90.875 100.25 90.875H92C90.3431 90.875 89 89.5319 89 87.875V81.875C89 80.2181 90.3431 78.875 92 78.875Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint5_linear_0_4)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(78 68) scale(78 68)">
+<stop stop-color="#A58BFF" stop-opacity="0.15"/>
+<stop offset="1" stop-color="#A58BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_4" x1="78.125" y1="44.75" x2="78.125" y2="56.75" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_4" x1="78.5" y1="56.75" x2="78.5" y2="78.875" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_4" x1="60.125" y1="78.875" x2="60.125" y2="90.875" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint4_linear_0_4" x1="78.5" y1="78.875" x2="78.5" y2="90.875" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint5_linear_0_4" x1="96.125" y1="78.875" x2="96.125" y2="90.875" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+</defs>
+</svg>
