@@ -2,7 +2,15 @@
 .skills__head { max-width: 621px; margin: 0 auto 30px; padding: 10px 20px; display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center; }
 .skills__head p { font: 400 17px/25px var(--font-inter); color: #baafc7; }
 .skills__marquee { overflow: hidden; padding: 12px 0; }
+<<<<<<< HEAD
 .skills__track { display: flex; width: max-content; animation: skills var(--dur, 40s) linear infinite; }
+=======
+<<<<<<< HEAD
+.skills__track { display: flex; width: max-content; animation: skills var(--dur, 40s) linear infinite; }
+=======
+.skills__track { display: flex; width: max-content; animation: skills 40s linear infinite; }
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
 .skills__marquee:hover .skills__track { animation-play-state: paused; }
 .skills__group { display: flex; gap: 27px; padding: 0 27px 0 0; margin: 0; list-style: none; }
 .skill { display: flex; flex-direction: column; align-items: center; gap: 14px; flex: none; min-width: 170px; }

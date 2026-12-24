@@ -3,7 +3,14 @@ import { A } from '../data/assets.js';
 import { LINKS } from '../data/content.js';
 import Marquee from './Marquee.jsx';
 import ParticleField from './ParticleField.jsx';
+<<<<<<< HEAD
 import HeroPill from './HeroPill.jsx';
+=======
+<<<<<<< HEAD
+import HeroPill from './HeroPill.jsx';
+=======
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
 import '../styles/Hero.css';
 
 export default function Hero() {
@@ -70,7 +77,15 @@ export default function Hero() {
           {/* Layer order matches Figma (bottom → top): fades, glass pill, glow, portrait, lower fade, card, arrow */}
           <div className="hero__fade hero__fade--top" />
           <div className="hero__fade hero__fade--left" />
+<<<<<<< HEAD
           <HeroPill />
+=======
+<<<<<<< HEAD
+          <HeroPill />
+=======
+          <div className="hero__pill" />
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
           <img className="hero__glow" src={A.portraitGlow} alt="" />
           <div className="hero__portrait">
             <img src={A.portrait} alt="Kowsalya R, UI/UX designer" />

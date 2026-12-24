@@ -1,4 +1,11 @@
 // Every image/icon used by the design, exported from Figma (file pr49ykAsBKAB8sF3lIt1vV, node 302:1006 (corrected design)).
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+// Every image/icon used by the design, exported from Figma (file pr49ykAsBKAB8sF3lIt1vV, node 302:1006 (corrected design)).
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
 // key -> [local file name, Figma asset hash]. Run `npm run assets` to download them into /public/assets.
 export const ASSET_BASE = 'https://www.figma.com/api/mcp/asset/03a9de62-d617-4c04-9742-1674841f1cdd';
 
@@ -18,6 +25,13 @@ export const FILES = {
   // vectors (svg)
   heroGradient: ['hero-gradient.svg', 'ea5f8e2eb98f7141.svg'],
   portraitGlow: ['portrait-glow-v2.svg', '6b2a366d67390cd6.svg'],
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+  portraitGlow: ['portrait-glow-v2.svg', '6b2a366d67390cd6.svg'],
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
   galleryGlow: ['gallery-glow.svg', '4eb3a549737921fe.svg'],
   sparklesYellow: ['sparkles-yellow.svg', '626ceda23f87a9c7.svg'],
   sparklesWhite: ['sparkles-white.svg', 'aaa2dd11f4653fad.svg'],
@@ -37,6 +51,15 @@ export const FILES = {
   line403: ['line-403.svg', 'c29389e331f6fb57.svg'],
   vector35: ['vector-35.svg', '8303fb79599ee686.svg'],
   skillFigma: ['skill-figma-v2.svg', '5688e58c126c3138.svg'],
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+  line403: ['line-403.svg', 'c29389e331f6fb57.svg'],
+  vector35: ['vector-35.svg', '8303fb79599ee686.svg'],
+  skillFigma: ['skill-figma-v2.svg', '5688e58c126c3138.svg'],
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
   skillGlow: ['skill-glow.svg', '98e00d9592c7304b.svg'],
   skillCanva: ['skill-canva-v2.svg', '79bbdb8855f5f89c.svg'],
   skillMiro: ['skill-miro-v2.svg', '9590e2ef034f0c71.svg'],
@@ -47,6 +70,21 @@ export const FILES = {
   skillResponsive: ['skill-responsive-v2.svg', 'bb40434c4e74d101.svg'],
   skillPrototype: ['skill-prototyping-v2.svg', '83710ecc736044d7.svg'],
   skillIA: ['skill-information-architecture-v2.svg', '10af57232940bf1b.svg'],
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+  skillCanva: ['skill-canva-v2.svg', '79bbdb8855f5f89c.svg'],
+  skillMiro: ['skill-miro-v2.svg', '9590e2ef034f0c71.svg'],
+  skillBalsamiq: ['skill-balsamiq-v2.svg', 'd5b7a6d5dd233f70.svg'],
+  skillXd: ['skill-adobe-xd-v2.svg', 'cf2750d564d4572b.svg'],
+  skillResearch: ['skill-user-research-v2.svg', 'a0929c844e70a62c.svg'],
+  skillWireframe: ['skill-wireframe-v2.svg', '86b69f2e9fcdd95c.svg'],
+  skillResponsive: ['skill-responsive-v2.svg', 'bb40434c4e74d101.svg'],
+  skillPrototype: ['skill-prototyping-v2.svg', '83710ecc736044d7.svg'],
+  skillIA: ['skill-information-architecture-v2.svg', '10af57232940bf1b.svg'],
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
 };
 
 // A.portrait -> "/assets/portrait.png"

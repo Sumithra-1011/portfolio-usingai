@@ -2,6 +2,14 @@
 
 Built from the corrected Figma design (node 302:1006).
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+Built from the corrected Figma design (node 302:1006).
+
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
+>>>>>>> 2ea89ebbd2963228e44c23b3a6af0e0539384e87
 ```bash
 npm install
 npm run assets   # downloads the NEW/changed images from Figma into public/assets (existing files are skipped)
