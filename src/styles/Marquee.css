@@ -3,8 +3,12 @@
 .marquee:hover .marquee__track { animation-play-state: paused; }
 .marquee__group { display: flex; gap: 20px; padding: 0 20px 0 0; margin: 0; list-style: none; }
 .marquee__group li { display: flex; align-items: center; gap: 4px; white-space: nowrap; font: 600 20px/1 var(--font-poppins); text-transform: capitalize; color: #fff; }
+<<<<<<< HEAD
 /* one copy = 100% of the track / number of copies, so the loop is seamless however many copies are rendered */
 @keyframes marquee { to { transform: translateX(calc(-100% / var(--copies, 2))); } }
+=======
+@keyframes marquee { to { transform: translateX(-50%); } }
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
 @media (max-width: 700px) {
   .marquee { height: 64px; margin: 0 -20px; }
   .marquee__group li { font-size: 18px; }

@@ -8,6 +8,10 @@ import App from './App.jsx';
 import './styles/index.css';
 import './styles/Effects.css';
 import './styles/ScrollAnimations.css';
+<<<<<<< HEAD
+=======
+import './styles/Effects.css';
+>>>>>>> 7ed6ab91a9987366e0f691433d970597ed041a17
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
