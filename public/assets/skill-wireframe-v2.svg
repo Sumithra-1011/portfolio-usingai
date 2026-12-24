@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="156" height="136" viewBox="0 0 156 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000005706">
+<ellipse id="Research profile glow" cx="78" cy="68" rx="78" ry="68" fill="url(#paint0_radial_0_32)"/>
+<g id="Wireframe Creation icon">
+<path id="Vector" d="M61.125 48.5H94.875C97.3603 48.5 99.375 50.5147 99.375 53V83.375C99.375 85.8603 97.3603 87.875 94.875 87.875H61.125C58.6397 87.875 56.625 85.8603 56.625 83.375V53C56.625 50.5147 58.6397 48.5 61.125 48.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_32)"/>
+<path id="Vector_2" d="M57 59.375H99M71.625 59.75V87.5M78 66.5H93M78 73.25H88.5M78 80.75H90.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_32)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_32" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(78 68) scale(78 68)">
+<stop stop-color="#A58BFF" stop-opacity="0.15"/>
+<stop offset="1" stop-color="#A58BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_32" x1="78" y1="48.5" x2="78" y2="87.875" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_32" x1="78" y1="59.375" x2="78" y2="87.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#A584FF"/>
+</linearGradient>
+</defs>
+</svg>
